@@ -1,0 +1,3 @@
+*.py text eol=lf    # 所有 .py 都是文本，提交时统一转成 Mac/Linux 的换行符，别打架
+*.png binary        # 所有 .png 都是二进制图片，一个字节都别乱改
+uv.lock -diff       # 对比代码差异时，跳过 uv.lock，别刷屏
